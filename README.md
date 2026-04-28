@@ -11,8 +11,8 @@ Identify key economic periods through rate fluctuations
 Provide an interactive dashboard for data exploration
 
 Project Files
-bbb.pbix → Power BI dashboard file
-Dataset → Monthly FED interest rate data
+fed-interest-rate-analysis.pbix --> Power BI dashboard file
+Dataset --> Monthly FED interest rate data
 
 Key Features
 Yearly Average Interest Rate Trend
